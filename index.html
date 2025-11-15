@@ -1,0 +1,250 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Advanced Styling & JavaScript — Task 3</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  
+  <header class="site-header">
+  <div class="header-left">
+    <img src="https://cdn.vectorstock.com/i/500p/92/27/beautiful-woman-with-beauty-icon-vector-9209227.jpg" alt="Logo" class="logo">
+  </div>
+
+  <h1>Advanced Styling & JavaScript — Task 3</h1>
+
+  <div class="header-right">
+    <span class="username">Anu S Y</span>
+  </div>
+</header>
+
+<!-- MAIN MENU BUTTONS -->
+<div class="menu">
+  <button class="menu-btn" data-target="carousel">Image Carousel</button>
+  <button class="menu-btn" data-target="quiz">Interactive Quiz</button>
+  <button class="menu-btn" data-target="api">Fetch Live Data (Joke API)</button>
+</div>
+<main class="container">
+  <!-- Carousel -->
+    <section id="carousel" class="card section" style="display:none;">
+      <h2 style="text-align:center; margin-bottom:1rem;">Image Carousels</h2>
+      <div class="carousel-row">
+
+    <!-- Nature -->
+    <div class="carousel-box">
+      <h3>Nature Carousel</h3>
+      <div class="carousel">
+        <button class="carousel-btn prev">‹</button>
+        <div class="carousel-track">
+          <img src="https://masterbundles.com/wp-content/uploads/2023/03/digitaldoodles_realistic_landscape_photography_of_lake_with_pin_d3ae4764-7d26-4b3c-aaf0-c567f30f848d-764-1536x1024.jpeg" />
+          <img src="https://img.freepik.com/premium-photo/lakefront-with-overhanging-trees_1234738-203873.jpg" />
+          <img src="https://jooinn.com/images/nature-338.jpg" />
+          <img src="https://centralca.cdn-anvilcms.net/media/images/2022/08/16/images/Photo_tips_pix.max-1200x675.jpg" />
+          <img src="https://i.pinimg.com/736x/3c/25/4a/3c254ad9e3bf2835561264f342e05e5b.jpg" />
+          <img src="https://www.canadiannaturephotographer.com/Fraz/9.jpg" />
+          <img src="https://i.etsystatic.com/17092464/r/il/3aed6e/2546560247/il_fullxfull.2546560247_tgzu.jpg" />
+          <img src="https://a.1stdibscdn.com/charles-leaver-paintings-19th-century-winter-landscape-oil-painting-of-kings-norton-warwickshire-for-sale-picture-2/a_1562/a_123959521685444776907/leaverc_winterkingsnorthon1_master.jpg" />
+        </div>
+        <button class="carousel-btn next">›</button>
+      </div>
+      <div class="carousel-dots"></div>
+    </div>
+
+    <!-- Animals -->
+    <div class="carousel-box">
+      <h3>Animals Carousel</h3>
+      <div class="carousel">
+        <button class="carousel-btn prev">‹</button>
+        <div class="carousel-track">
+          <img src="https://picsum.photos/id/237/400/250" />
+          <img src="https://th.bing.com/th/id/R.44e0316569fb9f2ddae5f01b67509357?rik=b64k6P8YIZf0%2fQ&riu=http%3a%2f%2fgetwallpapers.com%2fwallpaper%2ffull%2f0%2fa%2f2%2f1144118-download-free-animals-wallpapers-2560x1600.jpg&ehk=IzN9RC1O%2fG0kBBnz4Ew%2fAWJLJA8Bj0tutFxGBby9NtM%3d&risl=&pid=ImgRaw&r=0" />
+          <img src="https://www.africanparks.org/sites/default/files/styles/inline_image_style/public/teaser_image/2018-03/African%20Parks%20is%20restoring%20Nkhotakota%20moving%20286%20elephants%20and%20over%201300%20animals%20to%20Nkhkotakota%20as%20part%20of%20the%20elephant%20translocation_AfricanParks_Frank%20Weitzer.jpg?itok=7ABx-4TQ" />
+          <img src="https://media.cntraveller.in/wp-content/uploads/2019/03/Untitled-design-191.jpg" />
+          <img src="https://images7.alphacoders.com/109/1096326.jpg" />
+          <img src="https://a-z-animals.com/media/2019/10/shutterstock_233505751-768x512.jpg" />
+          <img src="https://images.pexels.com/photos/47547/squirrel-animal-cute-rodents-47547.jpeg?cs=srgb&dl=pexels-pixabay-47547.jpg&fm=jpg" />
+          <img src="https://media.greenmatters.com/brand-img/sgkBw2RFa/0x0/endangered-1589914579950.jpg" /> 
+          </div>
+        <button class="carousel-btn next">›</button>
+      </div>
+      <div class="carousel-dots"></div>
+    </div>
+
+    <!-- Birds Carousel -->
+    <div class="carousel-box">
+      <h3>Birds Carousel</h3>
+      <div class="carousel">
+        <button class="carousel-btn prev">‹</button>
+        <div class="carousel-track">
+          <img src="https://images.pexels.com/photos/326900/pexels-photo-326900.jpeg?cs=srgb&dl=wood-flight-bird-326900.jpg&fm=jpg" />
+          <img src="https://img.freepik.com/premium-photo/solitary-penguin-sunset-icy-terrain_884296-458956.jpg"/>
+          <img src="https://www.creativefabrica.com/wp-content/uploads/2024/03/27/Colorful-Triple-Birds-HD-picture-Ai-Graphics-94247055-1.jpg" />
+          <img src="https://dog-cat-names.com/wp-content/uploads/2021/02/Flamingo-names.jpg"/>
+          <img src="https://tse3.mm.bing.net/th/id/OIP.e7LGkF3YdIH_juAokAIwggHaFj?cb=ucfimg2ucfimg=1&rs=1&pid=ImgDetMain&o=7&rm=3" />
+          <img src="https://th.bing.com/th/id/R.966de1bbd5c6ba40ce1f55b22fb68c18?rik=XUbaBUsW%2bFBjqA&riu=http%3a%2f%2f2.bp.blogspot.com%2f-ccV7gLfEyPc%2fUDn7XW7W4FI%2fAAAAAAAACTM%2fnoWdkiDwWCk%2fs1600%2fHD%2bBirds%2bwallpaper%2b%2525288%252529.jpg&ehk=4rkTCjvfw9c%2fB%2fgk%2fxbJBMX60Oz0I%2ber6Wfc7bU6eHE%3d&risl=&pid=ImgRaw&r=0" /> 
+          <img src="https://img.freepik.com/premium-photo/vibrant-wild-hawk-portrait_941761-213.jpg" /> 
+          <img src="https://img.freepik.com/premium-photo/vibrant-yellow-bird-with-outstretched-wings-soaring-through-green-white-bokeh-background_14117-722321.jpg" /> 
+        </div>
+        <button class="carousel-btn next">›</button>
+      </div>
+      <div class="carousel-dots"></div>
+    </div>
+  </div>
+
+  <div class="carousel-row">
+    <!-- Historic -->
+    <div class="carousel-box">
+      <h3>Historic Carousel</h3>
+      <div class="carousel">
+        <button class="carousel-btn prev">‹</button>
+        <div class="carousel-track">
+          <img src="https://www.karnatakatourism.org/wp-content/uploads/2020/07/Vastuchitra_AnupGandhe_Karnataka-1-768x504.jpg" />
+          <img src="https://www.worldatlas.com/r/w1200/upload/e5/0e/5f/shutterstock-122322643.jpg" />
+          <img src="https://tse3.mm.bing.net/th/id/OIP.MgqzNDOxmj3v_4STA3uLqwHaFj?cb=ucfimg2ucfimg=1&w=640&h=480&rs=1&pid=ImgDetMain&o=7&rm=3" />
+          <img src="https://thetravelshots.com/wp-content/uploads/2021/01/Belur-Halebid-%E2%80%93-Historic-Temple-Town.jpg" />
+          <img src="https://assets.traveltriangle.com/blog/wp-content/uploads/2016/07/Chitradurga-Fort-in-Karnataka.jpg" />
+          <img src="https://thesouthfirst.com/wp-content/uploads/2023/03/virupaksha-temple.jpg" />
+          <img src="https://i.pinimg.com/originals/74/c5/75/74c575f86a82662056462e7bbda84e7e.jpg" />
+          <img src="https://karnatakatourism.org/wp-content/uploads/2020/05/Mallikarjuna-Temple-Pattadakal-2.jpg" />
+        </div>
+        <button class="carousel-btn next">›</button>
+      </div>
+      <div class="carousel-dots"></div>
+    </div>
+
+    <!-- Wonders of the World -->
+    <div class="carousel-box">
+      <h3>Wonders of the World Carousel</h3>
+      <div class="carousel">
+        <button class="carousel-btn prev">‹</button>
+        <div class="carousel-track">
+          <img src="https://img.locationscout.net/images/2017-07/colosseum-rome-italy_l.jpeg" />
+          <img src="https://i0.wp.com/landlopers.com/wp-content/uploads/2018/04/Taj-Mahal-India.jpg?fit=1854%2C1512&ssl=1" alt="Taj Mahal" loading="lazy"/>
+          <img src="https://wallpapercave.com/wp/X91faat.jpg" />
+          <img src="https://www.ancient-origins.net/sites/default/files/field/image/Petra-Jordan-Ad-Deir-Monastery.jpg" />
+          <img src="https://wallpaperaccess.com/full/1099507.jpg" />
+          <img src="https://img.freepik.com/premium-photo/christ-redeemer-rio-de-janeiro-brazil-statue-christ-redeemer-corcovado-rio-de-janeiro-brazil-south-america_1028938-236299.jpg?w=2000" />
+          <img src="https://www.tripsavvy.com/thmb/XYJevuxyirYYJA633coZ9SD4jF8=/3865x2576/filters:no_upscale():max_bytes(150000):strip_icc()/el-castillo--148592462-59a70345685fbe001067598e.jpg" /> 
+          </div>
+        <button class="carousel-btn next">›</button>
+      </div>
+      <div class="carousel-dots"></div>
+    </div>
+
+    <!-- Planets Carousel -->
+    <div class="carousel-box">
+      <h3>Planets Carousel</h3>
+      <div class="carousel">
+        <button class="carousel-btn prev">‹</button>
+        <div class="carousel-track">
+          <img src="https://images8.alphacoders.com/549/549917.jpg" />
+          <img src="https://tse1.mm.bing.net/th/id/OIP.I1uexlEp8nMRNwvdc5f4mgHaEK?cb=ucfimg2ucfimg=1&w=900&h=506&rs=1&pid=ImgDetMain&o=7&rm=3"/>
+          <img src="https://t3.ftcdn.net/jpg/07/17/17/58/360_F_717175844_O9NmXjwPGRWsH3lxuzgDfwLghISyFcVz.jpg"/>
+          <img src="https://wallpapercave.com/wp/wp3658479.png" />
+          <img src="https://images.fineartamerica.com/images/artworkimages/mediumlarge/1/jupiter-david-robinson.jpg"/>
+          <img src="https://wallpaperaccess.com/full/538127.jpg" />
+          <img src="https://png.pngtree.com/thumb_back/fh260/background/20231002/pngtree-stunning-nighttime-view-of-planet-uranus-realistic-3d-rendering-image_13577412.png" /> 
+          <img src="https://images.stockcake.com/public/f/6/5/f65bf93a-d658-41e1-ba6a-b3353d535a3e_large/majestic-blue-planet-stockcake.jpg" /> 
+           </div>
+        <button class="carousel-btn next">›</button>
+      </div>
+      <div class="carousel-dots"></div>
+    </div>
+  </div>
+</section>
+
+<!-- Quiz --> 
+ <!-- QUIZ SECTION (keeps data-target="quiz" on the menu) -->
+<section id="quiz" class="section card" style="display:none;">
+  <h2 style="text-align:center; margin-bottom:1rem;">Interactive Quizes</h2>
+
+  <div class="quiz-row">
+    <!-- HTML Quiz box -->
+    <div id="quiz-html" class="quiz-box card">
+      <h3>HTML Quiz</h3>
+      <div class="quiz-content">
+        <div class="question"></div>
+        <div class="answers"></div>
+        <button class="next-btn btn">Next</button>
+        <div class="score hidden"></div>
+      </div>
+    </div>
+
+    <!-- CSS Quiz box -->
+    <div id="quiz-css" class="quiz-box card">
+      <h3>CSS Quiz</h3>
+      <div class="quiz-content">
+        <div class="question"></div>
+        <div class="answers"></div>
+        <button class="next-btn btn">Next</button>
+        <div class="score hidden"></div>
+      </div>
+    </div>
+
+    <!-- Java Quiz box -->
+    <div id="quiz-java" class="quiz-box card">
+      <h3>Java Quiz</h3>
+      <div class="quiz-content">
+        <div class="question"></div>
+        <div class="answers"></div>
+        <button class="next-btn btn">Next</button>
+        <div class="score hidden"></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="quiz-row">
+    <!-- Node.js Quiz box -->
+    <div id="quiz-node" class="quiz-box card">
+      <h3>Node.js Quiz</h3>
+      <div class="quiz-content">
+        <div class="question"></div>
+        <div class="answers"></div>
+        <button class="next-btn btn">Next</button>
+        <div class="score hidden"></div>
+      </div>
+    </div>
+
+    <!-- React Quiz box -->
+    <div id="quiz-react" class="quiz-box card">
+      <h3>React Quiz</h3>
+      <div class="quiz-content">
+        <div class="question"></div>
+        <div class="answers"></div>
+        <button class="next-btn btn">Next</button>
+        <div class="score hidden"></div>
+      </div>
+    </div>
+
+    <!-- MongoDB Quiz box -->
+    <div id="quiz-mongo" class="quiz-box card">
+      <h3>MongoDB Quiz</h3>
+      <div class="quiz-content">
+        <div class="question"></div>
+        <div class="answers"></div>
+        <button class="next-btn btn">Next</button>
+        <div class="score hidden"></div>
+      </div>
+    </div>
+  </div>
+</section>
+</section>
+
+<!-- API Fetch -->
+    <section id="api" class="card section" style="display:none;">
+      <h2>Fetch Live Data (Joke API)</h2>
+      <p>Click the button to fetch a random joke from a public API.</p>
+      <button id="fetch-joke" class="btn">Get a Joke</button>
+      <div id="joke" class="joke-box"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <small>Task 3 — Advanced Styling & JS • Built by Anu</small>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
